@@ -1,3 +1,0 @@
-PRIVATE_KEY=0x1234567890abcdef1234567890abcdef1234567890abcdef1234567890abcdef
-PRIVATE_KEY=0xfeedface00000000000000000000000000000000000000000000000000000004
-seed=abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon about

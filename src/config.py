@@ -1,0 +1,4 @@
+# Ethereum configuration
+PRIVATE_KEY = "0xdeadbeef00000000000000000000000000000000000000000000000000000001"
+RPC_URL = "https://polygon-rpc.com"
+CHAIN_ID = 137
